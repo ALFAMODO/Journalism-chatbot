@@ -1,4 +1,4 @@
-# Priyanshi Assistant
+# Journalism Assistant
 
 A clean personal assistant for Priyanshi built with Next.js, Gemini, Google Search grounding, and browser-local conversation history.
 
